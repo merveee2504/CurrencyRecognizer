@@ -1,0 +1,4 @@
+MicroAccuracy: 93.33%
+MacroAccuracy: 93.33%
+LogLoss: 0.2480
+Date: 2025-10-06 20:53

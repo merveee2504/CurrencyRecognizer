@@ -1,0 +1,36 @@
+﻿# Visual Studio / .NET build artifacts
+bin/
+obj/
+.vs/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# User and log files
+*.user
+*.suo
+*.log
+*.cache
+*.pdb
+*.dll
+*.exe
+
+# Archives and installers
+*.zip
+*.7z
+*.rar
+*.iso
+
+# ML / Dataset files
+data/
+datasets/
+*.onnx
+*.pb
+*.pt
+*.ckpt
+*.h5
+*.mp4
+*.jpg
+*.png

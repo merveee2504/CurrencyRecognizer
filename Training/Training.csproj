@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net8.0</TargetFramework>
+
+		<!-- TensorFlow е само x64 -->
+		<PlatformTarget>x64</PlatformTarget>
+
+		<!-- Казваме на SDK да възстанови пакети за win-x64 -->
+		<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+		<!-- ако имаш повече RIDs, ползвай: <RuntimeIdentifiers>win-x64</RuntimeIdentifiers> -->
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.ML" Version="4.0.2" />
+		<PackageReference Include="Microsoft.ML.ImageAnalytics" Version="4.0.2" />
+		<PackageReference Include="Microsoft.ML.Vision" Version="4.0.2" />
+		<!-- копира tensorflow.dll (CPU) -->
+		<PackageReference Include="SciSharp.TensorFlow.Redist" Version="2.3.1" />
+	</ItemGroup>
+</Project>
